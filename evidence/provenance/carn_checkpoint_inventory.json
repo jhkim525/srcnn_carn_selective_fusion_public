@@ -1,0 +1,15 @@
+{
+  "commit": "40d3514f81cccd680d846cd5ab07af35f2c8e0e2",
+  "files": [
+    {
+      "path": "checkpoint/carn.pth",
+      "bytes": 6382822,
+      "sha256": "85a9dd798c164f7fc1d2c303de3b5780dbb732097144f9560f1ccb5105f67cbc"
+    },
+    {
+      "path": "checkpoint/carn_m.pth",
+      "bytes": 1670695,
+      "sha256": "d48a759a84509351facb6b7c6d5bd6edec98b98519b8c464ee4ab44d2ba964ff"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "summary_sha256": "b811276c2a0e6460f014546b3c8de3fc3874aafa23df5977bb12c05a48d3ce74",
+  "statistics_sha256": "376a5b6f872c1d98a5e5a626c70736bd7f702a8c99668febf32587c0d96426b1",
+  "figures": [
+    "/content/drive/MyDrive/SRCNN_CARN/outputs/final_stability_v1/figures/final60_mean_psnr.png",
+    "/content/drive/MyDrive/SRCNN_CARN/outputs/final_stability_v1/figures/final60_gains_ci.png"
+  ],
+  "note": "CI plot intentionally zoomed; oracle uses HR; constant rules identical to CARN"
+}

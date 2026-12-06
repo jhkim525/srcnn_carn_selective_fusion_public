@@ -1,0 +1,2571 @@
+{
+  "config_sha256": "73febdb2f593cc10f20e4bfdbbd27b72ad4f1b23a4164602f44ab22b112f0754",
+  "regions": {
+    "excluded_outer_6": {
+      "pixels": 2459808,
+      "srcnn_sse": 104989.87393786076,
+      "carn_sse": 2925.757951005146,
+      "srcnn_mse": 0.04268214183296451,
+      "carn_mse": 0.0011894253336053652
+    },
+    "valid_outer_band_6_to_96": {
+      "pixels": 34823520,
+      "srcnn_sse": 51597.97995781648,
+      "carn_sse": 39892.261501245375,
+      "srcnn_mse": 0.0014816991492478785,
+      "carn_mse": 0.0011455551162330912
+    },
+    "inner96_grid_band": {
+      "pixels": 8340768,
+      "srcnn_sse": 17989.446181010528,
+      "carn_sse": 13735.190128736238,
+      "srcnn_mse": 0.002156809322715909,
+      "carn_mse": 0.0016467536477140041
+    },
+    "inner96_non_grid": {
+      "pixels": 124316064,
+      "srcnn_sse": 270180.4534653243,
+      "carn_sse": 207180.64163804983,
+      "srcnn_mse": 0.002173335004117604,
+      "carn_mse": 0.0016665637164803562
+    },
+    "primary_remainder": {
+      "pixels": 16121232,
+      "srcnn_sse": 22379.145077783935,
+      "carn_sse": 17704.901586336073,
+      "srcnn_mse": 0.0013881783400787194,
+      "carn_mse": 0.0010982350223814204
+    }
+  },
+  "images": [
+    {
+      "image_id": "0841",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 553.6072580788766,
+          "carn_sse": 17.4459899597242
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 245.13407519824648,
+          "carn_sse": 171.46858256226065
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 230.386056754435,
+          "carn_sse": 169.22959004169326
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 3567.94009405973,
+          "carn_sse": 2657.964612563583
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 84.44768319191017,
+          "carn_sse": 58.10811580269628
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.039136236856368356,
+          "srcnn_winning_patches": 3,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.005689390539645345,
+          "srcnn_winning_patches": 2,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0842",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 3291.447484819864,
+          "carn_sse": 23.15091152096852
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 476.8515350201435,
+          "carn_sse": 371.1750998380779
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 130.86405913112893,
+          "carn_sse": 100.38444220332677
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 1987.4657138626756,
+          "carn_sse": 1584.8182850328462
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 357.70203680901244,
+          "carn_sse": 274.80503902773324
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0843",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 56.701247863919455,
+          "carn_sse": 0.27056573691761127
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 0.07463126255627728,
+          "carn_sse": 1.6881320573180647
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 14.88892022626459,
+          "carn_sse": 7.680791041770884
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 242.2311621086548,
+          "carn_sse": 125.58748963922916
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 0.03710277248616001,
+          "carn_sse": 0.8461052903669084
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 5.65589696374988,
+          "srcnn_winning_patches": 135,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 4.042396168988093,
+          "srcnn_winning_patches": 119,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0844",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 3372.967437769079,
+          "carn_sse": 0.6371378314213869
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 10.353829250055302,
+          "carn_sse": 6.145298449315792
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 9.761149212779308,
+          "carn_sse": 3.00774718764442
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 142.9466881279931,
+          "carn_sse": 43.96657720101442
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 8.538373007800828,
+          "carn_sse": 4.8282191750366374
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.08795349837608746,
+          "srcnn_winning_patches": 5,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.08278965954034789,
+          "srcnn_winning_patches": 9,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0845",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1035.8765225064028,
+          "carn_sse": 65.8745928413011
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 1992.7119515729478,
+          "carn_sse": 1112.6312881786948
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 717.6650737309785,
+          "carn_sse": 426.4999582127417
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 9695.563376767852,
+          "carn_sse": 6089.5813769640845
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 529.3885042305288,
+          "carn_sse": 316.7280921809065
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.003718105492369783,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0846",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40752,
+          "srcnn_sse": 2411.4462839507014,
+          "carn_sse": 20.51800544323102
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 576720,
+          "srcnn_sse": 632.5125884149559,
+          "carn_sse": 275.0516274930812
+        },
+        "inner96_grid_band": {
+          "pixels": 134928,
+          "srcnn_sse": 635.0470719311816,
+          "carn_sse": 314.08367213625013
+        },
+        "inner96_non_grid": {
+          "pixels": 2038320,
+          "srcnn_sse": 9374.577769274922,
+          "carn_sse": 5187.942094299495
+        },
+        "primary_remainder": {
+          "pixels": 311532,
+          "srcnn_sse": 428.99204668825337,
+          "carn_sse": 227.41300100264934
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0011699383040735256,
+          "srcnn_winning_patches": 14,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.002454593865188315,
+          "srcnn_winning_patches": 14,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0847",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 2662.7487741694104,
+          "carn_sse": 26.53887616060374
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 463.47477525848024,
+          "carn_sse": 315.73825676480715
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 258.0933220471637,
+          "carn_sse": 170.7729009631662
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 4185.318832206758,
+          "carn_sse": 2731.013253414584
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 295.3298888287919,
+          "carn_sse": 230.9577449787833
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 5.417490990443623,
+          "srcnn_winning_patches": 3,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 5.393725467993704,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0848",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 42768,
+          "srcnn_sse": 1346.1107820301684,
+          "carn_sse": 36.57687444804196
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 606960,
+          "srcnn_sse": 603.962104760836,
+          "carn_sse": 415.3533353189464
+        },
+        "inner96_grid_band": {
+          "pixels": 159312,
+          "srcnn_sse": 332.3988225351566,
+          "carn_sse": 227.8766825064923
+        },
+        "inner96_non_grid": {
+          "pixels": 2324400,
+          "srcnn_sse": 5199.483051537678,
+          "carn_sse": 3573.597929911634
+        },
+        "primary_remainder": {
+          "pixels": 173736,
+          "srcnn_sse": 92.68441550276268,
+          "carn_sse": 70.69172059478223
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 192
+        },
+        "96": {
+          "oracle_regret_sse": 0.0010535655807717426,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 192
+        }
+      }
+    },
+    {
+      "image_id": "0849",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1779.07202326508,
+          "carn_sse": 155.64400287874014
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 3395.905857170528,
+          "carn_sse": 2192.3899464819883
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 905.9649641246226,
+          "carn_sse": 592.4131146332566
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 13728.880322845793,
+          "carn_sse": 8930.155779122808
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 1587.5772419623254,
+          "carn_sse": 1037.8712882581465
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0850",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 2105.4138387366643,
+          "carn_sse": 9.904177880535848
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 263.66919841446156,
+          "carn_sse": 174.3063557393873
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 209.59536129305667,
+          "carn_sse": 134.64182932923077
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 3144.096062047905,
+          "carn_sse": 2090.724715373466
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 213.6374286896803,
+          "carn_sse": 152.84942768629543
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0083612812763727,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0851",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40464,
+          "srcnn_sse": 750.1770701299583,
+          "carn_sse": 18.937318950837813
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 572400,
+          "srcnn_sse": 438.1228468099862,
+          "carn_sse": 302.82032275440673
+        },
+        "inner96_grid_band": {
+          "pixels": 133488,
+          "srcnn_sse": 176.45800598645442,
+          "carn_sse": 135.83313128285067
+        },
+        "inner96_non_grid": {
+          "pixels": 1995408,
+          "srcnn_sse": 3052.1013202835834,
+          "carn_sse": 2284.8005762305943
+        },
+        "primary_remainder": {
+          "pixels": 262860,
+          "srcnn_sse": 324.85891121050315,
+          "carn_sse": 227.8011931824742
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 1.1030345160883646,
+          "srcnn_winning_patches": 50,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.6933667566834769,
+          "srcnn_winning_patches": 50,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0852",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 38160,
+          "srcnn_sse": 43.43654548838741,
+          "carn_sse": 8.606650096310506
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 537840,
+          "srcnn_sse": 194.85943389352022,
+          "carn_sse": 151.5802204770216
+        },
+        "inner96_grid_band": {
+          "pixels": 114816,
+          "srcnn_sse": 115.78585641184262,
+          "carn_sse": 98.75392282857244
+        },
+        "inner96_non_grid": {
+          "pixels": 1659264,
+          "srcnn_sse": 1788.445339245836,
+          "carn_sse": 1544.8148106174872
+        },
+        "primary_remainder": {
+          "pixels": 129960,
+          "srcnn_sse": 31.66499229195717,
+          "carn_sse": 24.801063921382394
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.24123050982114952,
+          "srcnn_winning_patches": 9,
+          "valid_patches": 144
+        },
+        "96": {
+          "oracle_regret_sse": 0.12591341631191638,
+          "srcnn_winning_patches": 11,
+          "valid_patches": 144
+        }
+      }
+    },
+    {
+      "image_id": "0853",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1207.2814920376788,
+          "carn_sse": 2.4004004046480913
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 37.33267305540721,
+          "carn_sse": 26.69480063031458
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 67.26329245296003,
+          "carn_sse": 36.793551309603245
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 1005.9255252475476,
+          "carn_sse": 600.1414503070116
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 24.552939887272686,
+          "carn_sse": 18.15961237510557
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 2.136208098384179,
+          "srcnn_winning_patches": 75,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 1.5256557381802005,
+          "srcnn_winning_patches": 69,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0854",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 37152,
+          "srcnn_sse": 1818.0253653659079,
+          "carn_sse": 58.344885674296556
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 522720,
+          "srcnn_sse": 931.4638798426018,
+          "carn_sse": 753.9664384150212
+        },
+        "inner96_grid_band": {
+          "pixels": 102624,
+          "srcnn_sse": 316.5274103037726,
+          "carn_sse": 253.93625140966793
+        },
+        "inner96_non_grid": {
+          "pixels": 1516224,
+          "srcnn_sse": 5026.096065552429,
+          "carn_sse": 4093.8727026559386
+        },
+        "primary_remainder": {
+          "pixels": 193116,
+          "srcnn_sse": 451.1545136837764,
+          "carn_sse": 357.8277616727921
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 144
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 128
+        }
+      }
+    },
+    {
+      "image_id": "0855",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 48816,
+          "srcnn_sse": 2554.331078211112,
+          "carn_sse": 17.563959047867037
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 697680,
+          "srcnn_sse": 303.8468065041807,
+          "carn_sse": 239.7848260411106
+        },
+        "inner96_grid_band": {
+          "pixels": 218160,
+          "srcnn_sse": 250.5112968341641,
+          "carn_sse": 208.46190234735013
+        },
+        "inner96_non_grid": {
+          "pixels": 3196944,
+          "srcnn_sse": 3597.186372919109,
+          "carn_sse": 3036.51972259377
+        },
+        "primary_remainder": {
+          "pixels": 449388,
+          "srcnn_sse": 315.3738807595909,
+          "carn_sse": 230.88237709243805
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 1.6794862057580129,
+          "srcnn_winning_patches": 27,
+          "valid_patches": 256
+        },
+        "96": {
+          "oracle_regret_sse": 1.6585900824455102,
+          "srcnn_winning_patches": 29,
+          "valid_patches": 256
+        }
+      }
+    },
+    {
+      "image_id": "0856",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 533.5433725470579,
+          "carn_sse": 82.32305745889758
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 1155.0329396282796,
+          "carn_sse": 981.6873660172907
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 272.4948592472348,
+          "carn_sse": 243.57263681719888
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 4058.0961038411597,
+          "carn_sse": 3608.8417734967115
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 262.07471361629734,
+          "carn_sse": 211.5740556194993
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.021285337601847587,
+          "srcnn_winning_patches": 3,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.08695759261642066,
+          "srcnn_winning_patches": 4,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0857",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 41328,
+          "srcnn_sse": 1866.1716889479712,
+          "carn_sse": 9.713560515496688
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 585360,
+          "srcnn_sse": 149.1240627637772,
+          "carn_sse": 137.30137120202133
+        },
+        "inner96_grid_band": {
+          "pixels": 144960,
+          "srcnn_sse": 38.97648218326528,
+          "carn_sse": 32.90067383125147
+        },
+        "inner96_non_grid": {
+          "pixels": 2116992,
+          "srcnn_sse": 556.3342308860584,
+          "carn_sse": 481.8599564246064
+        },
+        "primary_remainder": {
+          "pixels": 163884,
+          "srcnn_sse": 36.43798407414711,
+          "carn_sse": 35.71484000148582
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.07428854634262416,
+          "srcnn_winning_patches": 36,
+          "valid_patches": 192
+        },
+        "96": {
+          "oracle_regret_sse": 0.06979148595722728,
+          "srcnn_winning_patches": 33,
+          "valid_patches": 176
+        }
+      }
+    },
+    {
+      "image_id": "0858",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 265.2231004009042,
+          "carn_sse": 35.24318655448401
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 547.2970480949446,
+          "carn_sse": 431.8644513689327
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 183.8495269794704,
+          "carn_sse": 148.82762919213505
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 2775.922945761441,
+          "carn_sse": 2273.187346476123
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 289.8219828731236,
+          "carn_sse": 233.8392930169337
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0859",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 2436.6295099761714,
+          "carn_sse": 57.459006812063635
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 937.9744361598863,
+          "carn_sse": 763.8287704101825
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 368.0721999007608,
+          "carn_sse": 306.15877342062066
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 5597.376932246494,
+          "carn_sse": 4683.407862044829
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 616.1873403125776,
+          "carn_sse": 511.1808790663134
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0860",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 42768,
+          "srcnn_sse": 1564.4808209740336,
+          "carn_sse": 217.82460507495875
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 606960,
+          "srcnn_sse": 3801.0101642262816,
+          "carn_sse": 3344.056510685919
+        },
+        "inner96_grid_band": {
+          "pixels": 159312,
+          "srcnn_sse": 1140.570302386092,
+          "carn_sse": 1034.921873946233
+        },
+        "inner96_non_grid": {
+          "pixels": 2324400,
+          "srcnn_sse": 16919.187483961134,
+          "carn_sse": 15326.379698765491
+        },
+        "primary_remainder": {
+          "pixels": 173736,
+          "srcnn_sse": 156.0877612890544,
+          "carn_sse": 77.63442526902121
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 192
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 192
+        }
+      }
+    },
+    {
+      "image_id": "0861",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 981.5217203323949,
+          "carn_sse": 92.61083037660056
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 2326.646268386683,
+          "carn_sse": 1513.2196351587413
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 702.97692107862,
+          "carn_sse": 538.951250332126
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 10763.873499802776,
+          "carn_sse": 8206.87179924476
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 880.5108650369127,
+          "carn_sse": 563.2990961549157
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.16379579775924036,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.005639220127829914,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0862",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 2568.440001020832,
+          "carn_sse": 4.0465966469165044
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 55.06767185840644,
+          "carn_sse": 54.318705211295956
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 64.88683477460535,
+          "carn_sse": 58.59147733017872
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 942.5920403602748,
+          "carn_sse": 846.0860425247058
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 22.346931576411958,
+          "carn_sse": 22.29702279043957
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.2924993354042167,
+          "srcnn_winning_patches": 60,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.24754105182574015,
+          "srcnn_winning_patches": 49,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0863",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 42336,
+          "srcnn_sse": 2835.831081413069,
+          "carn_sse": 22.036012345658953
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 600480,
+          "srcnn_sse": 290.0489488357058,
+          "carn_sse": 265.19030742309616
+        },
+        "inner96_grid_band": {
+          "pixels": 150000,
+          "srcnn_sse": 55.74832850351197,
+          "carn_sse": 47.49820083406869
+        },
+        "inner96_non_grid": {
+          "pixels": 2267184,
+          "srcnn_sse": 867.7218373156763,
+          "carn_sse": 734.8525932718117
+        },
+        "primary_remainder": {
+          "pixels": 334236,
+          "srcnn_sse": 332.3336393483248,
+          "carn_sse": 301.4394943728023
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.1653018407976652,
+          "srcnn_winning_patches": 6,
+          "valid_patches": 192
+        },
+        "96": {
+          "oracle_regret_sse": 0.15598040093014753,
+          "srcnn_winning_patches": 7,
+          "valid_patches": 176
+        }
+      }
+    },
+    {
+      "image_id": "0864",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 997.092006174536,
+          "carn_sse": 20.779805410282723
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 442.4159681928089,
+          "carn_sse": 377.13970526808527
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 123.71830082083312,
+          "carn_sse": 102.18081058216205
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 1915.455117087938,
+          "carn_sse": 1587.7914064990837
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 221.65032667331892,
+          "carn_sse": 195.8190977712264
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.1030659705356527,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.40583771262188906,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0865",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 42768,
+          "srcnn_sse": 1635.8192743161615,
+          "carn_sse": 29.625923552712038
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 606960,
+          "srcnn_sse": 701.4612070204523,
+          "carn_sse": 617.3197134688793
+        },
+        "inner96_grid_band": {
+          "pixels": 159312,
+          "srcnn_sse": 264.5479344132287,
+          "carn_sse": 235.32833102968192
+        },
+        "inner96_non_grid": {
+          "pixels": 2324400,
+          "srcnn_sse": 3868.4188849675566,
+          "carn_sse": 3378.4301731053374
+        },
+        "primary_remainder": {
+          "pixels": 173736,
+          "srcnn_sse": 403.91927449822384,
+          "carn_sse": 350.55950153002493
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.09029637646992938,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 192
+        },
+        "96": {
+          "oracle_regret_sse": 0.6880795739264625,
+          "srcnn_winning_patches": 5,
+          "valid_patches": 192
+        }
+      }
+    },
+    {
+      "image_id": "0866",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 2206.337456180667,
+          "carn_sse": 132.4001014077951
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 2158.3492094921035,
+          "carn_sse": 1998.6933802077097
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 291.60109170712803,
+          "carn_sse": 262.77977315885136
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 4126.661261843597,
+          "carn_sse": 3733.0979361880295
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 1956.373790268431,
+          "carn_sse": 1832.0200229935772
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.012725970885568927,
+          "srcnn_winning_patches": 2,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.012725970885568927,
+          "srcnn_winning_patches": 2,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0867",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1202.3355451917068,
+          "carn_sse": 18.03450442721787
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 485.6319882324457,
+          "carn_sse": 307.8976241053612
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 230.1075771621896,
+          "carn_sse": 155.95945779022688
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 3718.4340095153425,
+          "carn_sse": 2531.5622899008895
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 299.7015637624174,
+          "carn_sse": 205.78173221901665
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0868",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 3840.8209828316167,
+          "carn_sse": 11.893902745878684
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 242.97372714956902,
+          "carn_sse": 165.8371308237734
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 92.41577129761357,
+          "carn_sse": 53.15344989743363
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 1424.0840203197663,
+          "carn_sse": 835.0592510577997
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 174.5527758692443,
+          "carn_sse": 124.46902728584118
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0869",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 2263.1533395051893,
+          "carn_sse": 3.3988121749125586
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 84.21342291553873,
+          "carn_sse": 65.72556021480347
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 618.835013416133,
+          "carn_sse": 526.2999609881268
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 9150.892988242891,
+          "carn_sse": 7831.147892514629
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 46.33305338030674,
+          "carn_sse": 39.294408826877685
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.06852537039510831,
+          "srcnn_winning_patches": 5,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.015671415266522937,
+          "srcnn_winning_patches": 6,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0870",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 43200,
+          "srcnn_sse": 1901.8195910753934,
+          "carn_sse": 30.369852227632578
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 613440,
+          "srcnn_sse": 471.5532492078322,
+          "carn_sse": 381.9494609826655
+        },
+        "inner96_grid_band": {
+          "pixels": 161472,
+          "srcnn_sse": 211.49006199563573,
+          "carn_sse": 172.8954928100193
+        },
+        "inner96_non_grid": {
+          "pixels": 2388768,
+          "srcnn_sse": 3203.508017253666,
+          "carn_sse": 2614.66157727356
+        },
+        "primary_remainder": {
+          "pixels": 235260,
+          "srcnn_sse": 158.98660586568298,
+          "carn_sse": 120.46159425982259
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 208
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 192
+        }
+      }
+    },
+    {
+      "image_id": "0871",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1539.5481762533657,
+          "carn_sse": 15.091090995433518
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 251.48473695910448,
+          "carn_sse": 165.28296465603773
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 98.34229125419353,
+          "carn_sse": 63.66777750668727
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 1449.4546865729078,
+          "carn_sse": 928.3287087961929
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 173.62999596746215,
+          "carn_sse": 118.49163452182533
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0009503340632506241,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0872",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1873.0868193007364,
+          "carn_sse": 75.29207113551723
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 1354.1490015219608,
+          "carn_sse": 1043.3720297160924
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 537.0178434880158,
+          "carn_sse": 430.64322990439643
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 8158.923149380512,
+          "carn_sse": 6526.141102189175
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 626.0391453447769,
+          "carn_sse": 513.5475044116835
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0873",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1963.86120691033,
+          "carn_sse": 67.9650855094374
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 1111.05584851901,
+          "carn_sse": 846.7020629757089
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 532.0506040507947,
+          "carn_sse": 422.95402758720513
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 8164.219422567052,
+          "carn_sse": 6604.539133813844
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 785.0385367760198,
+          "carn_sse": 594.9639235565085
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.17039543278757208,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0874",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 2806.108641371694,
+          "carn_sse": 41.22152445097232
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 562.189822783853,
+          "carn_sse": 413.16902133756577
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 131.69865857891102,
+          "carn_sse": 98.06760521414485
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 1928.6811464305579,
+          "carn_sse": 1394.2237444223183
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 250.1694489231084,
+          "carn_sse": 202.64977452247155
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0015493174923300046,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0875",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 42768,
+          "srcnn_sse": 1242.4654194127588,
+          "carn_sse": 105.6553393147291
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 606960,
+          "srcnn_sse": 2043.8332511844042,
+          "carn_sse": 1413.177987201986
+        },
+        "inner96_grid_band": {
+          "pixels": 159312,
+          "srcnn_sse": 572.6329050530157,
+          "carn_sse": 437.4982313055388
+        },
+        "inner96_non_grid": {
+          "pixels": 2324400,
+          "srcnn_sse": 8798.436095394532,
+          "carn_sse": 6516.018035998231
+        },
+        "primary_remainder": {
+          "pixels": 173736,
+          "srcnn_sse": 489.25942201380064,
+          "carn_sse": 333.9165377763044
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 192
+        },
+        "96": {
+          "oracle_regret_sse": 0.6286377485791887,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 192
+        }
+      }
+    },
+    {
+      "image_id": "0876",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 764.7010065814118,
+          "carn_sse": 206.7392589848264
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 3225.041846485952,
+          "carn_sse": 2874.955216897864
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 688.7295002382996,
+          "carn_sse": 629.6761513360666
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 10201.394785802364,
+          "carn_sse": 9361.174135551075
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 1014.4730153092402,
+          "carn_sse": 896.4678866369943
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 12.370152566432973,
+          "srcnn_winning_patches": 4,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 12.289422271449869,
+          "srcnn_winning_patches": 4,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0877",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 38160,
+          "srcnn_sse": 486.75347143787013,
+          "carn_sse": 2.4027612358323847
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 537840,
+          "srcnn_sse": 71.36058851901134,
+          "carn_sse": 30.908601813353528
+        },
+        "inner96_grid_band": {
+          "pixels": 114816,
+          "srcnn_sse": 16.894239533362118,
+          "carn_sse": 7.805167219437348
+        },
+        "inner96_non_grid": {
+          "pixels": 1659264,
+          "srcnn_sse": 232.54321390134953,
+          "carn_sse": 107.66179832353309
+        },
+        "primary_remainder": {
+          "pixels": 129960,
+          "srcnn_sse": 17.849539620008244,
+          "carn_sse": 6.893994432844867
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 144
+        },
+        "96": {
+          "oracle_regret_sse": 0.00014561434843796128,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 144
+        }
+      }
+    },
+    {
+      "image_id": "0878",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 45216,
+          "srcnn_sse": 1936.1303652452393,
+          "carn_sse": 14.992467287107608
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 643680,
+          "srcnn_sse": 391.18245012522806,
+          "carn_sse": 244.9902971905352
+        },
+        "inner96_grid_band": {
+          "pixels": 178704,
+          "srcnn_sse": 122.63185419387763,
+          "carn_sse": 71.93157299711238
+        },
+        "inner96_non_grid": {
+          "pixels": 2682000,
+          "srcnn_sse": 1917.227180992704,
+          "carn_sse": 1130.9495848790143
+        },
+        "primary_remainder": {
+          "pixels": 330972,
+          "srcnn_sse": 236.23723627551422,
+          "carn_sse": 154.18473115703634
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 2.1624406134499212,
+          "srcnn_winning_patches": 6,
+          "valid_patches": 224
+        },
+        "96": {
+          "oracle_regret_sse": 2.017506467015491,
+          "srcnn_winning_patches": 6,
+          "valid_patches": 208
+        }
+      }
+    },
+    {
+      "image_id": "0879",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 46800,
+          "srcnn_sse": 1300.0634201738694,
+          "carn_sse": 31.541463762029153
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 667440,
+          "srcnn_sse": 683.1279444474014,
+          "carn_sse": 525.0052653937124
+        },
+        "inner96_grid_band": {
+          "pixels": 193776,
+          "srcnn_sse": 362.4529827170918,
+          "carn_sse": 264.9409548203636
+        },
+        "inner96_non_grid": {
+          "pixels": 2910864,
+          "srcnn_sse": 5854.623336808476,
+          "carn_sse": 4377.031104084001
+        },
+        "primary_remainder": {
+          "pixels": 353676,
+          "srcnn_sse": 508.9128109925606,
+          "carn_sse": 376.2223421006879
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 1.1560372033444413,
+          "srcnn_winning_patches": 51,
+          "valid_patches": 240
+        },
+        "96": {
+          "oracle_regret_sse": 0.9415371161182273,
+          "srcnn_winning_patches": 53,
+          "valid_patches": 224
+        }
+      }
+    },
+    {
+      "image_id": "0880",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1704.1314645704385,
+          "carn_sse": 7.675003700065728
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 114.96025140907437,
+          "carn_sse": 88.33646694516688
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 88.5927102760161,
+          "carn_sse": 73.84742931311268
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 1270.0084988513718,
+          "carn_sse": 1047.0290486314416
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 141.52263902481909,
+          "carn_sse": 108.64393019402493
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.009544217996285909,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.01117728060936063,
+          "srcnn_winning_patches": 2,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0881",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 39456,
+          "srcnn_sse": 2444.524878202503,
+          "carn_sse": 18.232833682549433
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 557280,
+          "srcnn_sse": 267.49943271039285,
+          "carn_sse": 254.54101637818314
+        },
+        "inner96_grid_band": {
+          "pixels": 128448,
+          "srcnn_sse": 307.46709095995845,
+          "carn_sse": 266.61801769904713
+        },
+        "inner96_non_grid": {
+          "pixels": 1845216,
+          "srcnn_sse": 4769.40199149293,
+          "carn_sse": 4141.644863220023
+        },
+        "primary_remainder": {
+          "pixels": 337500,
+          "srcnn_sse": 243.3873291169498,
+          "carn_sse": 222.41329753474173
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 3.4883487933542936,
+          "srcnn_winning_patches": 5,
+          "valid_patches": 160
+        },
+        "96": {
+          "oracle_regret_sse": 3.45348323930423,
+          "srcnn_winning_patches": 10,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0882",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1471.1054567490323,
+          "carn_sse": 1.281001608156019
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 21.812968343878836,
+          "carn_sse": 14.844726517508665
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 53.882737697695205,
+          "carn_sse": 38.316371790286794
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 956.4338197147695,
+          "carn_sse": 669.2087203318456
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 14.507071948080043,
+          "carn_sse": 9.565147323078438
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.3304470377993282,
+          "srcnn_winning_patches": 30,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.26349465312493914,
+          "srcnn_winning_patches": 30,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0883",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40896,
+          "srcnn_sse": 2073.4799823783833,
+          "carn_sse": 37.52265966140338
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 578880,
+          "srcnn_sse": 591.2559514705003,
+          "carn_sse": 485.8607412142219
+        },
+        "inner96_grid_band": {
+          "pixels": 142800,
+          "srcnn_sse": 280.19530161234366,
+          "carn_sse": 227.6205289799698
+        },
+        "inner96_non_grid": {
+          "pixels": 2052624,
+          "srcnn_sse": 4196.226278195649,
+          "carn_sse": 3383.46840538743
+        },
+        "primary_remainder": {
+          "pixels": 335868,
+          "srcnn_sse": 512.2339883816394,
+          "carn_sse": 422.8058742994631
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.02514094825876967,
+          "srcnn_winning_patches": 7,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.02135378440258373,
+          "srcnn_winning_patches": 5,
+          "valid_patches": 176
+        }
+      }
+    },
+    {
+      "image_id": "0884",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1506.497218293084,
+          "carn_sse": 53.84877649439445
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 770.4747179528986,
+          "carn_sse": 546.1211836599655
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 329.4972936244342,
+          "carn_sse": 244.84533765605644
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 4964.0074542228085,
+          "carn_sse": 3606.7819232119814
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 277.6599179968759,
+          "carn_sse": 188.30727429016477
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0885",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1034.8622823044252,
+          "carn_sse": 100.14091567674555
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 1540.4811939462243,
+          "carn_sse": 1298.1907656433405
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 632.0682514299777,
+          "carn_sse": 548.9566001212274
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 9779.145708244116,
+          "carn_sse": 8368.861498649032
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 881.2666334728392,
+          "carn_sse": 751.2578192007207
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.6808122409739923,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 1.2877672051687514,
+          "srcnn_winning_patches": 3,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0886",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1300.2289205637119,
+          "carn_sse": 2.3622196906768718
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 45.87898097087201,
+          "carn_sse": 38.04677712358003
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 34.37138036144988,
+          "carn_sse": 22.165280019534432
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 525.0565063911428,
+          "carn_sse": 325.9019245750533
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 26.229479145143458,
+          "carn_sse": 20.879485574806278
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.8178649348499635,
+          "srcnn_winning_patches": 43,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.5212804075014581,
+          "srcnn_winning_patches": 38,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0887",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1283.5026620927242,
+          "carn_sse": 65.41207892270572
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 976.0910427867782,
+          "carn_sse": 917.8177569599244
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 433.79300052794116,
+          "carn_sse": 359.4056185526937
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 6480.125330552517,
+          "carn_sse": 5357.990612216676
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 705.9759440043493,
+          "carn_sse": 663.3975472230746
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0006740350881102586,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0006740350881102586,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0888",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1662.4688276477161,
+          "carn_sse": 26.55347926267791
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 467.4244612675825,
+          "carn_sse": 267.63526510738114
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 138.21449881518092,
+          "carn_sse": 90.20920254403916
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 2086.4596242539556,
+          "carn_sse": 1328.9196134791587
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 211.1735167511352,
+          "carn_sse": 124.25220238837252
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0889",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 2432.4282809576316,
+          "carn_sse": 18.47598560791822
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 381.5930642624386,
+          "carn_sse": 225.9061157584547
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 141.83078094049023,
+          "carn_sse": 75.92401420008731
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 2149.925939135528,
+          "carn_sse": 1177.7911902777525
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 262.61151566797014,
+          "carn_sse": 154.96036823752138
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0890",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40752,
+          "srcnn_sse": 1598.791024689675,
+          "carn_sse": 75.47380047406564
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 576720,
+          "srcnn_sse": 1183.7598898503124,
+          "carn_sse": 1106.560818523376
+        },
+        "inner96_grid_band": {
+          "pixels": 134928,
+          "srcnn_sse": 320.36021631457436,
+          "carn_sse": 290.5277878725435
+        },
+        "inner96_non_grid": {
+          "pixels": 2038320,
+          "srcnn_sse": 5116.579633513393,
+          "carn_sse": 4668.398290465547
+        },
+        "primary_remainder": {
+          "pixels": 311532,
+          "srcnn_sse": 1001.2234003613298,
+          "carn_sse": 936.9686477546111
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 1.1862440976907482,
+          "srcnn_winning_patches": 2,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 1.1862440976907482,
+          "srcnn_winning_patches": 2,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0891",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 44352,
+          "srcnn_sse": 2429.811668145749,
+          "carn_sse": 67.08229736291852
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 630720,
+          "srcnn_sse": 1282.130072451538,
+          "carn_sse": 734.1685918100297
+        },
+        "inner96_grid_band": {
+          "pixels": 174384,
+          "srcnn_sse": 512.7002260152855,
+          "carn_sse": 297.1844858401806
+        },
+        "inner96_non_grid": {
+          "pixels": 2553264,
+          "srcnn_sse": 7124.494912626679,
+          "carn_sse": 4005.6145691961437
+        },
+        "primary_remainder": {
+          "pixels": 188784,
+          "srcnn_sse": 159.13932196515086,
+          "carn_sse": 129.91457559208828
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0008479194293968817,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 208
+        },
+        "96": {
+          "oracle_regret_sse": 0.0005529401908894727,
+          "srcnn_winning_patches": 2,
+          "valid_patches": 208
+        }
+      }
+    },
+    {
+      "image_id": "0892",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 39744,
+          "srcnn_sse": 2135.1130327006376,
+          "carn_sse": 13.75415043481794
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 561600,
+          "srcnn_sse": 473.93101813928365,
+          "carn_sse": 194.08352837058075
+        },
+        "inner96_grid_band": {
+          "pixels": 129888,
+          "srcnn_sse": 245.30798814090167,
+          "carn_sse": 93.99648044702646
+        },
+        "inner96_non_grid": {
+          "pixels": 1888128,
+          "srcnn_sse": 3776.123857119621,
+          "carn_sse": 1466.4826849642955
+        },
+        "primary_remainder": {
+          "pixels": 145008,
+          "srcnn_sse": 183.51849451693397,
+          "carn_sse": 74.02528969044822
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0893",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1204.7403817965276,
+          "carn_sse": 11.396138715967979
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 209.14728808631537,
+          "carn_sse": 153.40728285322115
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 69.71217936099205,
+          "carn_sse": 48.68989052432822
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 964.0851727213362,
+          "carn_sse": 691.2941484710118
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 72.47859105332272,
+          "carn_sse": 63.01895371962824
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.001182056983380031,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0894",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 3298.7608785038237,
+          "carn_sse": 16.324820576019192
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 272.68803585951844,
+          "carn_sse": 214.7498890547912
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 100.86825459929652,
+          "carn_sse": 67.48621536254896
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 1576.2018225666366,
+          "carn_sse": 1035.2987688137769
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 242.43135250456115,
+          "carn_sse": 194.71408564506123
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0895",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 39744,
+          "srcnn_sse": 2317.643624003992,
+          "carn_sse": 384.2483617641206
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 561600,
+          "srcnn_sse": 5387.709557570411,
+          "carn_sse": 4849.921903725861
+        },
+        "inner96_grid_band": {
+          "pixels": 129888,
+          "srcnn_sse": 878.1945560403815,
+          "carn_sse": 827.3820671110831
+        },
+        "inner96_non_grid": {
+          "pixels": 1888128,
+          "srcnn_sse": 12318.929882272147,
+          "carn_sse": 11610.953110724935
+        },
+        "primary_remainder": {
+          "pixels": 145008,
+          "srcnn_sse": 1284.1106985834826,
+          "carn_sse": 1206.2077369973508
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        },
+        "96": {
+          "oracle_regret_sse": 2.731474571197967,
+          "srcnn_winning_patches": 4,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0896",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 4138.595128661086,
+          "carn_sse": 1.382942054541953
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 19.330868896827376,
+          "carn_sse": 18.243884472984583
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 27.558942066355314,
+          "carn_sse": 11.211107375871489
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 455.5118082335662,
+          "carn_sse": 186.23238675265156
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 8.528907715609161,
+          "carn_sse": 8.220055117872093
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0897",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40752,
+          "srcnn_sse": 1231.706379115576,
+          "carn_sse": 163.53553035374154
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 576720,
+          "srcnn_sse": 2631.75411696504,
+          "carn_sse": 2273.6711858127655
+        },
+        "inner96_grid_band": {
+          "pixels": 134928,
+          "srcnn_sse": 770.9346680846858,
+          "carn_sse": 655.0699073580291
+        },
+        "inner96_non_grid": {
+          "pixels": 2038320,
+          "srcnn_sse": 11640.82311753595,
+          "carn_sse": 9988.41999208325
+        },
+        "primary_remainder": {
+          "pixels": 311532,
+          "srcnn_sse": 1232.9828279881613,
+          "carn_sse": 1060.3678519283108
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0898",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1629.4816892173437,
+          "carn_sse": 2.484451601310692
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 42.56645910560753,
+          "carn_sse": 37.11037373840246
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 65.11261227982502,
+          "carn_sse": 41.87289487184654
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 979.5123608671083,
+          "carn_sse": 603.9318526142366
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 16.550647183646326,
+          "carn_sse": 16.460849452238193
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.020303361576656576,
+          "srcnn_winning_patches": 21,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.01937734447975714,
+          "srcnn_winning_patches": 28,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0899",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 40608,
+          "srcnn_sse": 1011.9490435773639,
+          "carn_sse": 10.645331855987413
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 574560,
+          "srcnn_sse": 371.5209570409743,
+          "carn_sse": 150.39505950633708
+        },
+        "inner96_grid_band": {
+          "pixels": 134208,
+          "srcnn_sse": 181.6158343302286,
+          "carn_sse": 77.39157617922567
+        },
+        "inner96_non_grid": {
+          "pixels": 2016864,
+          "srcnn_sse": 2918.3515779357276,
+          "carn_sse": 1232.2514540580344
+        },
+        "primary_remainder": {
+          "pixels": 287196,
+          "srcnn_sse": 92.65190703509728,
+          "carn_sse": 37.21482317723176
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.011491841112028167,
+          "srcnn_winning_patches": 1,
+          "valid_patches": 176
+        },
+        "96": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 160
+        }
+      }
+    },
+    {
+      "image_id": "0900",
+      "regions": {
+        "excluded_outer_6": {
+          "pixels": 38160,
+          "srcnn_sse": 1079.4698916911725,
+          "carn_sse": 56.850002221521834
+        },
+        "valid_outer_band_6_to_96": {
+          "pixels": 537840,
+          "srcnn_sse": 1013.4676395904789,
+          "carn_sse": 548.2604971359352
+        },
+        "inner96_grid_band": {
+          "pixels": 114816,
+          "srcnn_sse": 283.2149095826666,
+          "carn_sse": 148.8953176326141
+        },
+        "inner96_non_grid": {
+          "pixels": 1659264,
+          "srcnn_sse": 3800.7280815326476,
+          "carn_sse": 2089.3602571522933
+        },
+        "primary_remainder": {
+          "pixels": 129960,
+          "srcnn_sse": 104.09317418322007,
+          "carn_sse": 54.01218845952269
+        }
+      },
+      "oracle_regret": {
+        "6": {
+          "oracle_regret_sse": 0.0,
+          "srcnn_winning_patches": 0,
+          "valid_patches": 144
+        },
+        "96": {
+          "oracle_regret_sse": 0.05662985549587152,
+          "srcnn_winning_patches": 2,
+          "valid_patches": 144
+        }
+      }
+    }
+  ],
+  "region_definition": "first four regions partition full image; remainder is a separate overlapping subset of primary mask; grid band is +/-2 HR pixels around internal LR32 lines",
+  "aggregation": "pixel-pooled MSE for regional diagnosis; different from image-equal mean PSNR",
+  "transition_boundaries": 0,
+  "transition_note": "frozen patch rule uses CARN everywhere, so no SRCNN/CARN transition boundary exists; grid bands alone are not stitching artifacts",
+  "primary_oracle_regret_sse": 39.61469164939375,
+  "top10_percent_patch_count": 1074,
+  "top10_percent_regret_share": 1.0,
+  "cost_note": "constant CARN SSE minus patch oracle SSE; misses SRCNN-better patches, not a nonconstant routing failure",
+  "scope": "post-hoc diagnostic of frozen outputs; no retuning"
+}

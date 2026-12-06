@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "run": "stability_epoch7_lr1e4_v1",
+  "development_ids": [
+    "0801",
+    "0802",
+    "0803",
+    "0804",
+    "0805",
+    "0806",
+    "0807",
+    "0808",
+    "0809",
+    "0810",
+    "0811",
+    "0812",
+    "0813",
+    "0814",
+    "0815",
+    "0816",
+    "0817",
+    "0818",
+    "0819",
+    "0820",
+    "0821",
+    "0822",
+    "0823",
+    "0824",
+    "0825",
+    "0826",
+    "0827",
+    "0828",
+    "0829",
+    "0830",
+    "0831",
+    "0832",
+    "0833",
+    "0834",
+    "0835",
+    "0836",
+    "0837",
+    "0838",
+    "0839",
+    "0840"
+  ],
+  "final_ids": [
+    "0841",
+    "0842",
+    "0843",
+    "0844",
+    "0845",
+    "0846",
+    "0847",
+    "0848",
+    "0849",
+    "0850",
+    "0851",
+    "0852",
+    "0853",
+    "0854",
+    "0855",
+    "0856",
+    "0857",
+    "0858",
+    "0859",
+    "0860",
+    "0861",
+    "0862",
+    "0863",
+    "0864",
+    "0865",
+    "0866",
+    "0867",
+    "0868",
+    "0869",
+    "0870",
+    "0871",
+    "0872",
+    "0873",
+    "0874",
+    "0875",
+    "0876",
+    "0877",
+    "0878",
+    "0879",
+    "0880",
+    "0881",
+    "0882",
+    "0883",
+    "0884",
+    "0885",
+    "0886",
+    "0887",
+    "0888",
+    "0889",
+    "0890",
+    "0891",
+    "0892",
+    "0893",
+    "0894",
+    "0895",
+    "0896",
+    "0897",
+    "0898",
+    "0899",
+    "0900"
+  ],
+  "folds": [
+    [
+      "0833",
+      "0808",
+      "0840",
+      "0819",
+      "0805",
+      "0838",
+      "0817",
+      "0806"
+    ],
+    [
+      "0826",
+      "0829",
+      "0822",
+      "0821",
+      "0836",
+      "0825",
+      "0811",
+      "0828"
+    ],
+    [
+      "0832",
+      "0831",
+      "0827",
+      "0807",
+      "0830",
+      "0812",
+      "0824",
+      "0810"
+    ],
+    [
+      "0837",
+      "0823",
+      "0820",
+      "0804",
+      "0801",
+      "0816",
+      "0818",
+      "0835"
+    ],
+    [
+      "0813",
+      "0815",
+      "0839",
+      "0803",
+      "0834",
+      "0802",
+      "0814",
+      "0809"
+    ]
+  ],
+  "models": {
+    "srcnn": {
+      "path": "/content/drive/MyDrive/SRCNN_CARN/checkpoints/stability_epoch7_lr1e4_v1/best.pt",
+      "sha256": "2db99d179185190fcd5b20686c30e7aba034313616d177dae7b54c85a94f8431",
+      "architecture": "Y 9-1-5 64/32; layer padding4/0/2"
+    },
+    "carn": {
+      "path": "/content/drive/MyDrive/SRCNN_CARN/external/CARN-pytorch/checkpoint/carn.pth",
+      "sha256": "85a9dd798c164f7fc1d2c303de3b5780dbb732097144f9560f1ccb5105f67cbc",
+      "multi_scale": true,
+      "group": 1,
+      "scale": 4,
+      "code_commit": "40d3514f81cccd680d846cd5ab07af35f2c8e0e2"
+    }
+  },
+  "evaluation": {
+    "scale": 4,
+    "primary_border_hr": 6,
+    "sensitivity_border_hr": 96,
+    "patch_lr": 32,
+    "grid_origin_lr": [
+      0,
+      0
+    ],
+    "remainder": "include",
+    "empty_patch": "exclude",
+    "inference": "FP32; autocast disabled; TF32 disabled",
+    "sse": "FP64",
+    "data_range": 1,
+    "y_formula": "(16+65.481*R+128.553*G+24.966*B)/255; RGB in [0,1]",
+    "carn_rgb_clip": [
+      0,
+      1
+    ],
+    "prediction_y_clip": [
+      0.06274509803921569,
+      0.9215686274509803
+    ],
+    "rounding": false,
+    "bicubic": {
+      "align_corners": false,
+      "antialias": false
+    },
+    "aggregation": "image-equal mean PSNR",
+    "blend_arithmetic": "FP64 blend of clipped FP32 predictions"
+  },
+  "feature_definition": "FP32 LR Y; reflect pad1; Sobel /8; sqrt(gx^2+gy^2); patch mean; image feature is whole LR mean including all pixels",
+  "masks": {
+    "6": {
+      "border_hr": 6,
+      "blend_alpha_srcnn": 0.03,
+      "image_rule": {
+        "type": "constant",
+        "model": "carn"
+      },
+      "patch_rule": {
+        "type": "constant",
+        "model": "carn"
+      },
+      "strong_single": "carn"
+    },
+    "96": {
+      "border_hr": 96,
+      "blend_alpha_srcnn": 0.03,
+      "image_rule": {
+        "type": "constant",
+        "model": "carn"
+      },
+      "patch_rule": {
+        "type": "constant",
+        "model": "carn"
+      },
+      "strong_single": "carn"
+    }
+  },
+  "comparisons": [
+    "bicubic",
+    "srcnn",
+    "carn",
+    "equal_blend",
+    "fixed_blend",
+    "image_rule",
+    "patch_rule"
+  ],
+  "diagnostics": [
+    "image_oracle",
+    "patch_oracle"
+  ],
+  "statistics": {
+    "paired_bootstrap_repeats": 10000,
+    "confidence": 0.95,
+    "seed": 20261123,
+    "resampling_unit": "image",
+    "method": "percentile",
+    "tie_tolerance_db": 1e-10
+  },
+  "source_files": {
+    "oracle": {
+      "path": "/content/drive/MyDrive/SRCNN_CARN/outputs/development/stability_epoch7_lr1e4_v1/oracle_lr32/summary.json",
+      "sha256": "93d7b2328f33db496a7cd1de18a813b8d5a212f20246a396db7aff8af0482947"
+    },
+    "blend": {
+      "path": "/content/drive/MyDrive/SRCNN_CARN/outputs/development/stability_epoch7_lr1e4_v1/fixed_blend/summary.json",
+      "sha256": "f458a92672ebd0e807fd79287da2687209505aa207e2bd04bd97c0e59bc7e0a2"
+    },
+    "sobel": {
+      "path": "/content/drive/MyDrive/SRCNN_CARN/outputs/development/stability_epoch7_lr1e4_v1/sobel_5fold_summary.json",
+      "sha256": "9a1f165bebceabe803daca17163295418f054e9c948cf55ce7e4f216df0712df"
+    },
+    "folds": {
+      "path": "/content/drive/MyDrive/SRCNN_CARN/configs/development_folds.json",
+      "sha256": "2356e84da22f8ddfcd1f060c7646891f7e190c0d848b349daed4794f4a2c0ba5"
+    }
+  },
+  "limitations": [
+    "CARN per-image training/checkpoint-selection history not fully verified",
+    "development inspected repeatedly; final images must not be used for retuning"
+  ],
+  "status": "settings_frozen_before_final_evaluation; evaluator edge-case checks still required"
+}

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this research material, please cite the associated undergraduate thesis."
+title: "Selective Fusion of Super-Resolved Images Based on Low-Resolution Patch Features and Its Performance Analysis"
+authors:
+  - family-names: Kim
+    given-names: Jihyeon
+type: software
+version: "1.0.0"

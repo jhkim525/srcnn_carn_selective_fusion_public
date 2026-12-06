@@ -1,0 +1,862 @@
+{
+  "patch_lr": 32,
+  "provenance": {
+    "srcnn_sha256": "2db99d179185190fcd5b20686c30e7aba034313616d177dae7b54c85a94f8431",
+    "carn_sha256": "85a9dd798c164f7fc1d2c303de3b5780dbb732097144f9560f1ccb5105f67cbc",
+    "carn_commit": "40d3514f81cccd680d846cd5ab07af35f2c8e0e2",
+    "pytorch_version": "2.14.1+cu130",
+    "inference_dtype": "float32",
+    "tf32": false,
+    "rounding": "none",
+    "scale": 4,
+    "bicubic_align_corners": false,
+    "bicubic_antialias": false,
+    "y_conversion": "(16+65.481R+128.553G+24.966B)/255",
+    "prediction_y_clip": [
+      0.06274509803921569,
+      0.9215686274509803
+    ]
+  },
+  "relative_error_definition": "(srcnn_sse-carn_sse)/(srcnn_sse+carn_sse), positive favors CARN",
+  "masks": {
+    "6": {
+      "mean_psnr_db": {
+        "bicubic": 28.204439476936564,
+        "srcnn": 28.854074110234016,
+        "carn": 30.439049878217663,
+        "image_oracle": 30.439049878217663,
+        "patch_oracle": 30.44146153152814
+      },
+      "strong_single": "carn",
+      "patch_gain_vs_strong_db": 0.0024116533104781013,
+      "patch_gain_vs_image_oracle_db": 0.0024116533104781013,
+      "top2_excluded_ids": [
+        "0831",
+        "0812"
+      ],
+      "top2_excluded_mean_gain_db": 0.0013645539388713133,
+      "images": [
+        {
+          "image_id": "0801",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 29.782535065292546,
+          "carn_psnr": 30.896622483971928,
+          "bicubic_psnr": 29.11153977917384,
+          "image_oracle_psnr": 30.896622483971928,
+          "patch_oracle_psnr": 30.896622483971928,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0802",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 35.751920398952514,
+          "carn_psnr": 37.309174631133494,
+          "bicubic_psnr": 35.07839096915281,
+          "image_oracle_psnr": 37.309174631133494,
+          "patch_oracle_psnr": 37.309174631133494,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0803",
+          "valid_pixels": 3090672,
+          "srcnn_psnr": 36.68531434292251,
+          "carn_psnr": 42.720833574860436,
+          "bicubic_psnr": 35.257225412927,
+          "image_oracle_psnr": 42.720833574860436,
+          "patch_oracle_psnr": 42.7303167052298,
+          "patch_gain_vs_strong_db": 0.009483130369360993
+        },
+        {
+          "image_id": "0804",
+          "valid_pixels": 2409264,
+          "srcnn_psnr": 27.703489284520657,
+          "carn_psnr": 28.98789921666733,
+          "bicubic_psnr": 27.010675498822255,
+          "image_oracle_psnr": 28.98789921666733,
+          "patch_oracle_psnr": 28.98789921666733,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0805",
+          "valid_pixels": 3090672,
+          "srcnn_psnr": 29.38520901370628,
+          "carn_psnr": 29.850718591528672,
+          "bicubic_psnr": 28.928038225192914,
+          "image_oracle_psnr": 29.850718591528672,
+          "patch_oracle_psnr": 29.850718591528675,
+          "patch_gain_vs_strong_db": 3.552713678800501e-15
+        },
+        {
+          "image_id": "0806",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 28.809053522894267,
+          "carn_psnr": 30.457113040284884,
+          "bicubic_psnr": 28.256971454117977,
+          "image_oracle_psnr": 30.457113040284884,
+          "patch_oracle_psnr": 30.457446935335607,
+          "patch_gain_vs_strong_db": 0.0003338950507227878
+        },
+        {
+          "image_id": "0807",
+          "valid_pixels": 2263248,
+          "srcnn_psnr": 21.214668599045623,
+          "carn_psnr": 21.671275069823885,
+          "bicubic_psnr": 20.962087871048375,
+          "image_oracle_psnr": 21.671275069823885,
+          "patch_oracle_psnr": 21.671275069823885,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0808",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 27.357760139199545,
+          "carn_psnr": 28.182739855862128,
+          "bicubic_psnr": 26.898752157629016,
+          "image_oracle_psnr": 28.182739855862128,
+          "patch_oracle_psnr": 28.183456710943332,
+          "patch_gain_vs_strong_db": 0.0007168550812046703
+        },
+        {
+          "image_id": "0809",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 32.89532009370066,
+          "carn_psnr": 33.722298019875986,
+          "bicubic_psnr": 32.176018623818194,
+          "image_oracle_psnr": 33.722298019875986,
+          "patch_oracle_psnr": 33.72420997800073,
+          "patch_gain_vs_strong_db": 0.0019119581247437623
+        },
+        {
+          "image_id": "0810",
+          "valid_pixels": 3090672,
+          "srcnn_psnr": 27.43364728682577,
+          "carn_psnr": 27.9304105597099,
+          "bicubic_psnr": 27.036092064085633,
+          "image_oracle_psnr": 27.9304105597099,
+          "patch_oracle_psnr": 27.931730988146498,
+          "patch_gain_vs_strong_db": 0.0013204284365961882
+        },
+        {
+          "image_id": "0811",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 29.714517033698638,
+          "carn_psnr": 30.179783450129474,
+          "bicubic_psnr": 29.190829595182997,
+          "image_oracle_psnr": 30.179783450129474,
+          "patch_oracle_psnr": 30.18075037857391,
+          "patch_gain_vs_strong_db": 0.0009669284444377979
+        },
+        {
+          "image_id": "0812",
+          "valid_pixels": 3090672,
+          "srcnn_psnr": 27.585678074977665,
+          "carn_psnr": 29.113074105025618,
+          "bicubic_psnr": 26.939290628350108,
+          "image_oracle_psnr": 29.113074105025618,
+          "patch_oracle_psnr": 29.133660210753256,
+          "patch_gain_vs_strong_db": 0.02058610572763797
+        },
+        {
+          "image_id": "0813",
+          "valid_pixels": 2944656,
+          "srcnn_psnr": 31.20953273665044,
+          "carn_psnr": 32.846143034486104,
+          "bicubic_psnr": 30.34609484993837,
+          "image_oracle_psnr": 32.846143034486104,
+          "patch_oracle_psnr": 32.8461443379348,
+          "patch_gain_vs_strong_db": 1.3034486983087845e-06
+        },
+        {
+          "image_id": "0814",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 28.410099405689074,
+          "carn_psnr": 29.665311532560416,
+          "bicubic_psnr": 28.024169354306853,
+          "image_oracle_psnr": 29.665311532560416,
+          "patch_oracle_psnr": 29.666668498463864,
+          "patch_gain_vs_strong_db": 0.0013569659034473602
+        },
+        {
+          "image_id": "0815",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 34.84196117541654,
+          "carn_psnr": 36.519786742580024,
+          "bicubic_psnr": 34.027098339029685,
+          "image_oracle_psnr": 36.519786742580024,
+          "patch_oracle_psnr": 36.52003750761415,
+          "patch_gain_vs_strong_db": 0.00025076503412435613
+        },
+        {
+          "image_id": "0816",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 31.591526025742212,
+          "carn_psnr": 33.02497634360523,
+          "bicubic_psnr": 31.11909260754625,
+          "image_oracle_psnr": 33.02497634360523,
+          "patch_oracle_psnr": 33.02498455451379,
+          "patch_gain_vs_strong_db": 8.210908561068209e-06
+        },
+        {
+          "image_id": "0817",
+          "valid_pixels": 3090672,
+          "srcnn_psnr": 32.66378089954174,
+          "carn_psnr": 33.9296461299636,
+          "bicubic_psnr": 31.947131654486192,
+          "image_oracle_psnr": 33.9296461299636,
+          "patch_oracle_psnr": 33.9296461299636,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0818",
+          "valid_pixels": 3090672,
+          "srcnn_psnr": 28.74731969386296,
+          "carn_psnr": 30.353814233432594,
+          "bicubic_psnr": 27.981514755808025,
+          "image_oracle_psnr": 30.353814233432594,
+          "patch_oracle_psnr": 30.353833270225504,
+          "patch_gain_vs_strong_db": 1.9036792910043232e-05
+        },
+        {
+          "image_id": "0819",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 28.703449412672203,
+          "carn_psnr": 29.670992113688726,
+          "bicubic_psnr": 28.094750108178246,
+          "image_oracle_psnr": 29.670992113688726,
+          "patch_oracle_psnr": 29.670992113688726,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0820",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 24.12964467230614,
+          "carn_psnr": 26.13734035810549,
+          "bicubic_psnr": 23.161777786103105,
+          "image_oracle_psnr": 26.13734035810549,
+          "patch_oracle_psnr": 26.13934225486586,
+          "patch_gain_vs_strong_db": 0.002001896760368993
+        },
+        {
+          "image_id": "0821",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 27.88974867434852,
+          "carn_psnr": 33.65504333165691,
+          "bicubic_psnr": 26.837852683700596,
+          "image_oracle_psnr": 33.65504333165691,
+          "patch_oracle_psnr": 33.65504333165691,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0822",
+          "valid_pixels": 3212352,
+          "srcnn_psnr": 30.20471529162411,
+          "carn_psnr": 32.12423801252565,
+          "bicubic_psnr": 29.479018152668104,
+          "image_oracle_psnr": 32.12423801252565,
+          "patch_oracle_psnr": 32.12423801252565,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0823",
+          "valid_pixels": 2579616,
+          "srcnn_psnr": 26.197643722162645,
+          "carn_psnr": 27.368876726025793,
+          "bicubic_psnr": 25.785269813813176,
+          "image_oracle_psnr": 27.368876726025793,
+          "patch_oracle_psnr": 27.368876726025793,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0824",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 27.64917852084413,
+          "carn_psnr": 29.962748167921976,
+          "bicubic_psnr": 26.8151494215781,
+          "image_oracle_psnr": 29.962748167921976,
+          "patch_oracle_psnr": 29.96283235686708,
+          "patch_gain_vs_strong_db": 8.41889451024258e-05
+        },
+        {
+          "image_id": "0825",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 27.07665061427873,
+          "carn_psnr": 28.80771007179563,
+          "bicubic_psnr": 26.26856282766053,
+          "image_oracle_psnr": 28.80771007179563,
+          "patch_oracle_psnr": 28.8177329844057,
+          "patch_gain_vs_strong_db": 0.010022912610072154
+        },
+        {
+          "image_id": "0826",
+          "valid_pixels": 3090672,
+          "srcnn_psnr": 24.63790105601437,
+          "carn_psnr": 25.443123790081977,
+          "bicubic_psnr": 24.21041577429639,
+          "image_oracle_psnr": 25.443123790081977,
+          "patch_oracle_psnr": 25.443125198466475,
+          "patch_gain_vs_strong_db": 1.4083844988022065e-06
+        },
+        {
+          "image_id": "0827",
+          "valid_pixels": 3090672,
+          "srcnn_psnr": 32.566496767744376,
+          "carn_psnr": 34.959181798675026,
+          "bicubic_psnr": 31.92742373125085,
+          "image_oracle_psnr": 34.959181798675026,
+          "patch_oracle_psnr": 34.95988078386762,
+          "patch_gain_vs_strong_db": 0.0006989851925922608
+        },
+        {
+          "image_id": "0828",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 18.223599985504315,
+          "carn_psnr": 23.002489420409738,
+          "bicubic_psnr": 17.449312912971983,
+          "image_oracle_psnr": 23.002489420409738,
+          "patch_oracle_psnr": 23.002626075401366,
+          "patch_gain_vs_strong_db": 0.00013665499162840433
+        },
+        {
+          "image_id": "0829",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 27.573374040664508,
+          "carn_psnr": 27.9072333914715,
+          "bicubic_psnr": 27.30843770312003,
+          "image_oracle_psnr": 27.9072333914715,
+          "patch_oracle_psnr": 27.90770215948843,
+          "patch_gain_vs_strong_db": 0.0004687680169297437
+        },
+        {
+          "image_id": "0830",
+          "valid_pixels": 1630512,
+          "srcnn_psnr": 25.546378407568398,
+          "carn_psnr": 25.97926768862105,
+          "bicubic_psnr": 25.15831457086151,
+          "image_oracle_psnr": 25.97926768862105,
+          "patch_oracle_psnr": 25.98564525293606,
+          "patch_gain_vs_strong_db": 0.006377564315009465
+        },
+        {
+          "image_id": "0831",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 29.140210133019462,
+          "carn_psnr": 31.6363832301414,
+          "bicubic_psnr": 28.2928457846752,
+          "image_oracle_psnr": 31.6363832301414,
+          "patch_oracle_psnr": 31.660410207155792,
+          "patch_gain_vs_strong_db": 0.024026977014390383
+        },
+        {
+          "image_id": "0832",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 30.47401496960407,
+          "carn_psnr": 32.47017725416168,
+          "bicubic_psnr": 29.442147033971892,
+          "image_oracle_psnr": 32.47017725416168,
+          "patch_oracle_psnr": 32.470227941860735,
+          "patch_gain_vs_strong_db": 5.068769905136605e-05
+        },
+        {
+          "image_id": "0833",
+          "valid_pixels": 3115008,
+          "srcnn_psnr": 32.85075035101053,
+          "carn_psnr": 35.64794401589048,
+          "bicubic_psnr": 31.57838235685049,
+          "image_oracle_psnr": 35.64794401589048,
+          "patch_oracle_psnr": 35.64948412094095,
+          "patch_gain_vs_strong_db": 0.0015401050504664227
+        },
+        {
+          "image_id": "0834",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 26.32756861887073,
+          "carn_psnr": 26.853569287509053,
+          "bicubic_psnr": 25.92070995507134,
+          "image_oracle_psnr": 26.853569287509053,
+          "patch_oracle_psnr": 26.853575171137688,
+          "patch_gain_vs_strong_db": 5.883628634961724e-06
+        },
+        {
+          "image_id": "0835",
+          "valid_pixels": 3261024,
+          "srcnn_psnr": 23.91146626783341,
+          "carn_psnr": 24.212180065081345,
+          "bicubic_psnr": 23.610310759931092,
+          "image_oracle_psnr": 24.212180065081345,
+          "patch_oracle_psnr": 24.212180065081345,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0836",
+          "valid_pixels": 3090672,
+          "srcnn_psnr": 25.251984976899443,
+          "carn_psnr": 27.184133428555562,
+          "bicubic_psnr": 24.560711344329675,
+          "image_oracle_psnr": 27.184133428555562,
+          "patch_oracle_psnr": 27.184133428555562,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0837",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 25.959135729098932,
+          "carn_psnr": 27.615936134480545,
+          "bicubic_psnr": 25.2415241955762,
+          "image_oracle_psnr": 27.615936134480545,
+          "patch_oracle_psnr": 27.615936134480545,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0838",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 39.087213837245,
+          "carn_psnr": 39.422728127134874,
+          "bicubic_psnr": 38.7008134774924,
+          "image_oracle_psnr": 39.422728127134874,
+          "patch_oracle_psnr": 39.43332102551516,
+          "patch_gain_vs_strong_db": 0.010592898380288318
+        },
+        {
+          "image_id": "0839",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 29.971818358639727,
+          "carn_psnr": 30.377468516596274,
+          "bicubic_psnr": 29.540382715672546,
+          "image_oracle_psnr": 30.377468516596274,
+          "patch_oracle_psnr": 30.38097013470393,
+          "patch_gain_vs_strong_db": 0.003501618107655702
+        },
+        {
+          "image_id": "0840",
+          "valid_pixels": 2725632,
+          "srcnn_psnr": 29.006687208767325,
+          "carn_psnr": 29.761609582674055,
+          "bicubic_psnr": 28.502452127072495,
+          "image_oracle_psnr": 29.761609582674055,
+          "patch_oracle_psnr": 29.761609582674055,
+          "patch_gain_vs_strong_db": 0.0
+        }
+      ]
+    },
+    "96": {
+      "mean_psnr_db": {
+        "bicubic": 27.88127910959338,
+        "srcnn": 28.527314822398438,
+        "carn": 30.106877095439224,
+        "image_oracle": 30.106877095439224,
+        "patch_oracle": 30.1093074313466
+      },
+      "strong_single": "carn",
+      "patch_gain_vs_strong_db": 0.002430335907376957,
+      "patch_gain_vs_image_oracle_db": 0.002430335907376957,
+      "top2_excluded_ids": [
+        "0831",
+        "0812"
+      ],
+      "top2_excluded_mean_gain_db": 0.0011522604670211746,
+      "images": [
+        {
+          "image_id": "0801",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 29.90696425073294,
+          "carn_psnr": 31.05371900066043,
+          "bicubic_psnr": 29.224239084861914,
+          "image_oracle_psnr": 31.05371900066043,
+          "patch_oracle_psnr": 31.05371900066043,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0802",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 35.466351408264124,
+          "carn_psnr": 37.02601930100893,
+          "bicubic_psnr": 34.77691174599981,
+          "image_oracle_psnr": 37.02601930100893,
+          "patch_oracle_psnr": 37.02605055996558,
+          "patch_gain_vs_strong_db": 3.1258956653346104e-05
+        },
+        {
+          "image_id": "0803",
+          "valid_pixels": 2483712,
+          "srcnn_psnr": 35.8069564180747,
+          "carn_psnr": 41.9584468511335,
+          "bicubic_psnr": 34.364096168290374,
+          "image_oracle_psnr": 41.9584468511335,
+          "patch_oracle_psnr": 41.964627172109594,
+          "patch_gain_vs_strong_db": 0.006180320976092446
+        },
+        {
+          "image_id": "0804",
+          "valid_pixels": 1862784,
+          "srcnn_psnr": 27.275855886948598,
+          "carn_psnr": 28.507950175084297,
+          "bicubic_psnr": 26.5833777738343,
+          "image_oracle_psnr": 28.507950175084297,
+          "patch_oracle_psnr": 28.507950175084297,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0805",
+          "valid_pixels": 2483712,
+          "srcnn_psnr": 29.086096235118745,
+          "carn_psnr": 29.555280697010158,
+          "bicubic_psnr": 28.622909231349777,
+          "image_oracle_psnr": 29.555280697010158,
+          "patch_oracle_psnr": 29.555298734194714,
+          "patch_gain_vs_strong_db": 1.8037184556618513e-05
+        },
+        {
+          "image_id": "0806",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 28.412233009367615,
+          "carn_psnr": 30.06133346581008,
+          "bicubic_psnr": 27.85301205191134,
+          "image_oracle_psnr": 30.06133346581008,
+          "patch_oracle_psnr": 30.06161467909084,
+          "patch_gain_vs_strong_db": 0.00028121328076124996
+        },
+        {
+          "image_id": "0807",
+          "valid_pixels": 1729728,
+          "srcnn_psnr": 20.98995255454244,
+          "carn_psnr": 21.485127449982645,
+          "bicubic_psnr": 20.741511964459768,
+          "image_oracle_psnr": 21.485127449982645,
+          "patch_oracle_psnr": 21.48543198580407,
+          "patch_gain_vs_strong_db": 0.00030453582142442315
+        },
+        {
+          "image_id": "0808",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 26.64724420406085,
+          "carn_psnr": 27.48006745144536,
+          "bicubic_psnr": 26.186073412941177,
+          "image_oracle_psnr": 27.48006745144536,
+          "patch_oracle_psnr": 27.480368829715104,
+          "patch_gain_vs_strong_db": 0.000301378269742969
+        },
+        {
+          "image_id": "0809",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 32.73409451007068,
+          "carn_psnr": 33.50309206127137,
+          "bicubic_psnr": 32.05867096703705,
+          "image_oracle_psnr": 33.50309206127137,
+          "patch_oracle_psnr": 33.50309263883504,
+          "patch_gain_vs_strong_db": 5.775636751081947e-07
+        },
+        {
+          "image_id": "0810",
+          "valid_pixels": 2483712,
+          "srcnn_psnr": 26.575217855112957,
+          "carn_psnr": 27.068850739647267,
+          "bicubic_psnr": 26.18255144211946,
+          "image_oracle_psnr": 27.068850739647267,
+          "patch_oracle_psnr": 27.070134142913442,
+          "patch_gain_vs_strong_db": 0.0012834032661750427
+        },
+        {
+          "image_id": "0811",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 29.261976144697353,
+          "carn_psnr": 29.733435398233414,
+          "bicubic_psnr": 28.743419343233626,
+          "image_oracle_psnr": 29.733435398233414,
+          "patch_oracle_psnr": 29.733435398233414,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0812",
+          "valid_pixels": 2483712,
+          "srcnn_psnr": 27.369828747260193,
+          "carn_psnr": 29.03910084761748,
+          "bicubic_psnr": 26.69980937275234,
+          "image_oracle_psnr": 29.03910084761748,
+          "patch_oracle_psnr": 29.064312365938918,
+          "patch_gain_vs_strong_db": 0.025211518321437865
+        },
+        {
+          "image_id": "0813",
+          "valid_pixels": 2350656,
+          "srcnn_psnr": 30.541793415064944,
+          "carn_psnr": 32.18539690191913,
+          "bicubic_psnr": 29.667212198094255,
+          "image_oracle_psnr": 32.18539690191913,
+          "patch_oracle_psnr": 32.18576538868404,
+          "patch_gain_vs_strong_db": 0.00036848676491274546
+        },
+        {
+          "image_id": "0814",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 27.50510471193048,
+          "carn_psnr": 28.763117816242424,
+          "bicubic_psnr": 27.123707163765577,
+          "image_oracle_psnr": 28.763117816242424,
+          "patch_oracle_psnr": 28.764075378066774,
+          "patch_gain_vs_strong_db": 0.0009575618243502504
+        },
+        {
+          "image_id": "0815",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 35.472051706365384,
+          "carn_psnr": 37.09548336124004,
+          "bicubic_psnr": 34.66972895667944,
+          "image_oracle_psnr": 37.09548336124004,
+          "patch_oracle_psnr": 37.095859123368996,
+          "patch_gain_vs_strong_db": 0.0003757621289537383
+        },
+        {
+          "image_id": "0816",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 31.03886546442503,
+          "carn_psnr": 32.42577096772532,
+          "bicubic_psnr": 30.569532028950476,
+          "image_oracle_psnr": 32.42577096772532,
+          "patch_oracle_psnr": 32.42577418481771,
+          "patch_gain_vs_strong_db": 3.2170923915941785e-06
+        },
+        {
+          "image_id": "0817",
+          "valid_pixels": 2483712,
+          "srcnn_psnr": 32.00238925946615,
+          "carn_psnr": 33.2493889089673,
+          "bicubic_psnr": 31.288606034026873,
+          "image_oracle_psnr": 33.2493889089673,
+          "patch_oracle_psnr": 33.24938894051491,
+          "patch_gain_vs_strong_db": 3.154761429868813e-08
+        },
+        {
+          "image_id": "0818",
+          "valid_pixels": 2483712,
+          "srcnn_psnr": 28.208581520439914,
+          "carn_psnr": 29.8473771755056,
+          "bicubic_psnr": 27.445612184897634,
+          "image_oracle_psnr": 29.8473771755056,
+          "patch_oracle_psnr": 29.847414481371196,
+          "patch_gain_vs_strong_db": 3.730586559669291e-05
+        },
+        {
+          "image_id": "0819",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 28.732750144014712,
+          "carn_psnr": 29.78706255973072,
+          "bicubic_psnr": 28.09761054542022,
+          "image_oracle_psnr": 29.78706255973072,
+          "patch_oracle_psnr": 29.78706255973072,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0820",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 24.058464679990035,
+          "carn_psnr": 25.931668889112345,
+          "bicubic_psnr": 23.120713337944167,
+          "image_oracle_psnr": 25.931668889112345,
+          "patch_oracle_psnr": 25.93387309257421,
+          "patch_gain_vs_strong_db": 0.0022042034618650064
+        },
+        {
+          "image_id": "0821",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 27.761144217837987,
+          "carn_psnr": 33.59667271119423,
+          "bicubic_psnr": 26.72795552200339,
+          "image_oracle_psnr": 33.59667271119423,
+          "patch_oracle_psnr": 33.59667271119423,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0822",
+          "valid_pixels": 2594592,
+          "srcnn_psnr": 29.935959863423236,
+          "carn_psnr": 31.737345393458586,
+          "bicubic_psnr": 29.262020192508324,
+          "image_oracle_psnr": 31.737345393458586,
+          "patch_oracle_psnr": 31.737345393458586,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0823",
+          "valid_pixels": 2018016,
+          "srcnn_psnr": 25.891497686869762,
+          "carn_psnr": 27.025659066628002,
+          "bicubic_psnr": 25.484905999930216,
+          "image_oracle_psnr": 27.025659066628002,
+          "patch_oracle_psnr": 27.025659066628002,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0824",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 27.42052738116147,
+          "carn_psnr": 29.736732806539052,
+          "bicubic_psnr": 26.557559498672102,
+          "image_oracle_psnr": 29.736732806539052,
+          "patch_oracle_psnr": 29.73680172750083,
+          "patch_gain_vs_strong_db": 6.892096177679718e-05
+        },
+        {
+          "image_id": "0825",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 26.545004035056294,
+          "carn_psnr": 28.184391767407423,
+          "bicubic_psnr": 25.753878112574803,
+          "image_oracle_psnr": 28.184391767407423,
+          "patch_oracle_psnr": 28.195395078344276,
+          "patch_gain_vs_strong_db": 0.011003310936853694
+        },
+        {
+          "image_id": "0826",
+          "valid_pixels": 2483712,
+          "srcnn_psnr": 23.84089874630074,
+          "carn_psnr": 24.635312796891608,
+          "bicubic_psnr": 23.413374177671322,
+          "image_oracle_psnr": 24.635312796891608,
+          "patch_oracle_psnr": 24.635313028909515,
+          "patch_gain_vs_strong_db": 2.3201790710913883e-07
+        },
+        {
+          "image_id": "0827",
+          "valid_pixels": 2483712,
+          "srcnn_psnr": 32.26132572394865,
+          "carn_psnr": 34.64934299944293,
+          "bicubic_psnr": 31.617659612624408,
+          "image_oracle_psnr": 34.64934299944293,
+          "patch_oracle_psnr": 34.64950538419683,
+          "patch_gain_vs_strong_db": 0.00016238475389940277
+        },
+        {
+          "image_id": "0828",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 17.732344758344066,
+          "carn_psnr": 22.444838009233337,
+          "bicubic_psnr": 16.99041543282417,
+          "image_oracle_psnr": 22.444838009233337,
+          "patch_oracle_psnr": 22.445668715701864,
+          "patch_gain_vs_strong_db": 0.0008307064685268983
+        },
+        {
+          "image_id": "0829",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 27.46112687822653,
+          "carn_psnr": 27.838242879269508,
+          "bicubic_psnr": 27.160796205064397,
+          "image_oracle_psnr": 27.838242879269508,
+          "patch_oracle_psnr": 27.838636613226065,
+          "patch_gain_vs_strong_db": 0.00039373395655672994
+        },
+        {
+          "image_id": "0830",
+          "valid_pixels": 1153152,
+          "srcnn_psnr": 24.904574729355524,
+          "carn_psnr": 25.343373996959965,
+          "bicubic_psnr": 24.48057479125177,
+          "image_oracle_psnr": 25.343373996959965,
+          "patch_oracle_psnr": 25.348570934721735,
+          "patch_gain_vs_strong_db": 0.005196937761770215
+        },
+        {
+          "image_id": "0831",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 29.12497357796915,
+          "carn_psnr": 31.304134337131995,
+          "bicubic_psnr": 28.424136651119092,
+          "image_oracle_psnr": 31.304134337131995,
+          "patch_oracle_psnr": 31.33235035735889,
+          "patch_gain_vs_strong_db": 0.028216020226896177
+        },
+        {
+          "image_id": "0832",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 30.471060597740927,
+          "carn_psnr": 32.61418419545243,
+          "bicubic_psnr": 29.374160500899226,
+          "image_oracle_psnr": 32.61418419545243,
+          "patch_oracle_psnr": 32.61418419545243,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0833",
+          "valid_pixels": 2505888,
+          "srcnn_psnr": 32.38163464876048,
+          "carn_psnr": 35.20231180844624,
+          "bicubic_psnr": 31.139038971820344,
+          "image_oracle_psnr": 35.20231180844624,
+          "patch_oracle_psnr": 35.20244113797237,
+          "patch_gain_vs_strong_db": 0.00012932952613198267
+        },
+        {
+          "image_id": "0834",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 26.198262241226168,
+          "carn_psnr": 26.754624513705263,
+          "bicubic_psnr": 25.771759584998758,
+          "image_oracle_psnr": 26.754624513705263,
+          "patch_oracle_psnr": 26.754624513705263,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0835",
+          "valid_pixels": 2638944,
+          "srcnn_psnr": 23.55181356464867,
+          "carn_psnr": 23.841938979063848,
+          "bicubic_psnr": 23.26225781996154,
+          "image_oracle_psnr": 23.841938979063848,
+          "patch_oracle_psnr": 23.841999400979237,
+          "patch_gain_vs_strong_db": 6.0421915389241576e-05
+        },
+        {
+          "image_id": "0836",
+          "valid_pixels": 2483712,
+          "srcnn_psnr": 24.795169550355634,
+          "carn_psnr": 26.724091788848664,
+          "bicubic_psnr": 24.121569953898074,
+          "image_oracle_psnr": 26.724091788848664,
+          "patch_oracle_psnr": 26.724091788848664,
+          "patch_gain_vs_strong_db": 0.0
+        },
+        {
+          "image_id": "0837",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 25.764151251337243,
+          "carn_psnr": 27.413019027718015,
+          "bicubic_psnr": 25.05572563853807,
+          "image_oracle_psnr": 27.413019027718015,
+          "patch_oracle_psnr": 27.413283072752446,
+          "patch_gain_vs_strong_db": 0.0002640450344308931
+        },
+        {
+          "image_id": "0838",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 39.12354182747244,
+          "carn_psnr": 39.44382379706285,
+          "bicubic_psnr": 38.759799920247595,
+          "image_oracle_psnr": 39.44382379706285,
+          "patch_oracle_psnr": 39.45430216775875,
+          "patch_gain_vs_strong_db": 0.010478370695899741
+        },
+        {
+          "image_id": "0839",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 29.963980970412408,
+          "carn_psnr": 30.377797753381227,
+          "bicubic_psnr": 29.52289001451238,
+          "image_oracle_psnr": 30.377797753381227,
+          "patch_oracle_psnr": 30.3806431900013,
+          "patch_gain_vs_strong_db": 0.002845436620074082
+        },
+        {
+          "image_id": "0840",
+          "valid_pixels": 2151072,
+          "srcnn_psnr": 28.8708285195422,
+          "carn_psnr": 29.649555170385945,
+          "bicubic_psnr": 28.35138077404565,
+          "image_oracle_psnr": 29.649555170385945,
+          "patch_oracle_psnr": 29.649559943478767,
+          "patch_gain_vs_strong_db": 4.7730928223188585e-06
+        }
+      ]
+    }
+  },
+  "primary_plan_decision": "below_0.05_check_training_evaluation_then_stop_rule_expansion_and_diagnose_lr16"
+}

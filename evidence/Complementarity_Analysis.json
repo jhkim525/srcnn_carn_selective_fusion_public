@@ -1,0 +1,28 @@
+{
+  "pixel_oracle_rule_search_border6": {
+    "images": 40,
+    "valid_pixels": 111921264,
+    "srcnn_wins": 47986331,
+    "carn_wins": 63880054,
+    "ties": 54879,
+    "srcnn_win_fraction": 0.4287507957379752,
+    "carn_win_fraction": 0.5707588684845446,
+    "tie_fraction": 0.00049033577748014,
+    "mean_gain_db": 0.8984300647632348,
+    "min_gain_db": 0.5105772850825012,
+    "max_gain_db": 1.3579716703746953,
+    "positive_images": 40,
+    "mean_image_sse_reduction": 0.18613350849895582
+  },
+  "patch_asymmetry_final_border6": {
+    "images": 60,
+    "patches": 10736,
+    "srcnn_wins": 611,
+    "carn_wins": 10125,
+    "ties": 0,
+    "median_srcnn_winning_mse_advantage": 1.3243537977908651e-06,
+    "median_carn_winning_mse_advantage": 0.0002353661991082132,
+    "pooled_potential_sse_saving": 39.61469164939375,
+    "pooled_potential_sse_penalty": 78999.40102776923
+  }
+}

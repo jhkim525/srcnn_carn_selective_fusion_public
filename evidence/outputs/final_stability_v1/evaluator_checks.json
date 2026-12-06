@@ -1,0 +1,24 @@
+{
+  "config_sha256": "73febdb2f593cc10f20e4bfdbbd27b72ad4f1b23a4164602f44ab22b112f0754",
+  "core_sha256": "d0a2bb5908baaf3061db82b9b39e86e0260db22a2a3c71e022812231ab29cd78",
+  "pytorch_version": "2.14.1+cu130",
+  "cases": [
+    {
+      "border_hr": 6,
+      "valid_pixels": 15360,
+      "valid_patches": 2,
+      "empty_patches": 2,
+      "checks": "passed"
+    },
+    {
+      "border_hr": 96,
+      "valid_pixels": 5168,
+      "valid_patches": 4,
+      "empty_patches": 5,
+      "checks": "passed"
+    }
+  ],
+  "invalid_input_checks": 3,
+  "status": "passed",
+  "final_images_read": false
+}

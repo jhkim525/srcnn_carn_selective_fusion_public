@@ -1,0 +1,174 @@
+original_file	decision	reason
+scripts/analyze_development_blend.py	retained	evaluation_prerequisites
+scripts/analyze_development_oracle.py	retained	evaluation_prerequisites
+scripts/analyze_final_boundaries.py	retained	final_workflow
+scripts/analyze_final_statistics.py	retained	final_workflow
+scripts/analyze_spatial_blend_oracle.py	retained	reported_exploration
+scripts/analyze_stability_development_blend.py	retained	final_workflow
+scripts/analyze_stability_development_oracle.py	retained	final_workflow
+scripts/benchmark_final_pipelines.py	retained	final_workflow
+scripts/cache_development_outputs.py	retained	evaluation_prerequisites
+scripts/cache_stability_srcnn_development.py	retained	final_workflow
+scripts/check_alignment_sample.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/check_carn_crop_boundary.py	retained	evaluation_prerequisites
+scripts/check_carn_crop_boundary_second.py	retained	evaluation_prerequisites
+scripts/check_environment.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/check_final_evaluator.py	retained	final_workflow
+scripts/check_full_training_batch.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/check_patch_aggregation.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/check_resume_state.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/check_sample_pairs.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/check_srcnn_carn_aggregation.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/check_srcnn_padding.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/check_srcnn_reload.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/check_srcnn_selection_record.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/check_srcnn_shape.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/check_y_rounding_sample.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/continue_srcnn_subset.py	retained	training_prerequisites
+scripts/crossvalidate_epoch7_sobel_rules.py	retained	reported_exploration
+scripts/crossvalidate_spatial_blend.py	retained	reported_exploration
+scripts/crossvalidate_stability_sobel_rules.py	retained	final_workflow
+scripts/demo_sobel_assembly_0801.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/diagnose_development_oracle16.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/diagnose_development_pixel_oracle.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/diagnose_stability_development_oracle16.py	retained	final_workflow
+scripts/diagnose_stability_development_pixel_oracle.py	retained	final_workflow
+scripts/download_train_hr.py	retained	training_prerequisites
+scripts/download_train_lr.py	retained	training_prerequisites
+scripts/download_valid_hr.py	retained	training_prerequisites
+scripts/download_valid_lr.py	retained	training_prerequisites
+scripts/evaluate_epoch7_sobel_median_development.py	retained	reported_exploration
+scripts/evaluate_final_stability.py	retained	final_workflow
+scripts/evaluation_core.py	retained	final_workflow
+scripts/export_final_evidence.py	retained	final_workflow
+scripts/finish_spatial_blend_analysis.py	retained	reported_exploration
+scripts/freeze_stability_final_settings.py	retained	final_workflow
+scripts/infer_carn_sample.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/inspect_carn_checkpoints.py	retained	training_prerequisites
+scripts/inspect_full_training_position.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/load_carn.py	retained	training_prerequisites
+scripts/overfit_one_batch.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/plot_final_results.py	retained	final_workflow
+scripts/prepare_carn_source.py	retained	training_prerequisites
+scripts/prepare_development_data.py	retained	evaluation_prerequisites
+scripts/prepare_final_data.py	retained	final_workflow
+scripts/prepare_sample_y.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/prepare_srcnn_carn_check_pair.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/prepare_srcnn_full_data.py	retained	training_prerequisites
+scripts/prepare_srcnn_subset.py	retained	training_prerequisites
+scripts/prepare_storage.py	retained	training_prerequisites
+scripts/prepare_training_batch.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/replot_epoch7_sobel_comparison.py	retained	reported_exploration
+scripts/run_fsrcnn_carn_experiment.py	excluded	unrelated FSRCNN exploration
+scripts/save_environment.py	retained	training_prerequisites
+scripts/save_evaluation_masks.py	retained	evaluation_prerequisites
+scripts/score_sample.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/select_srcnn_epoch7.py	retained	training_prerequisites
+scripts/select_srcnn_full_checkpoint.py	retained	training_prerequisites
+scripts/select_srcnn_subset_checkpoint.py	retained	training_prerequisites
+scripts/train_srcnn_epoch3.py	retained	training_prerequisites
+scripts/train_srcnn_full_epoch.py	retained	training_prerequisites
+scripts/train_srcnn_stability_run.py	retained	final_workflow
+scripts/train_srcnn_subset.py	retained	training_prerequisites
+scripts/validate_srcnn_epochs_1_to_8.py	retained	training_prerequisites
+scripts/validate_srcnn_full_epoch.py	retained	training_prerequisites
+scripts/validate_srcnn_full_epoch2.py	retained	training_prerequisites
+scripts/validate_srcnn_sample.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/validate_srcnn_subset.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/visualize_epoch7_patch_diagnostic.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/visualize_epoch7_sample.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/visualize_epoch7_worst_rule_case.py	excluded	early diagnostic, superseded analysis or not needed by selected workflow
+scripts/visualize_final_diagnostics.py	retained	final_workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 3	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 5	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 6	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 8	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 11	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 13	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 15	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 17	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 19	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 21	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 23	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 26	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 28	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 30	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 33	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 35	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 37	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 39	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 41	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 43	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 45	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 48	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 50	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 52	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 54	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 56	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 58	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 60	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 63	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 65	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 67	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 69	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 71	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 73	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 75	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 78	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 80	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 82	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 84	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 86	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 88	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 90	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 93	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 95	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 97	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 99	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 101	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 103	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 107	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 109	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 111	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 113	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 115	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 117	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 119	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 121	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 123	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 125	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 127	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 129	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 131	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 133	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 135	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 137	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 139	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 141	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 143	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 145	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 147	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 149	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 151	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 153	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 155	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 157	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 159	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 161	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 163	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 165	retained	historical selected workflow
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 167	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 169	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 170	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 171	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 172	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 173	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 174	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 175	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 176	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 177	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 178	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 179	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 180	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 181	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
+SRCNN_CARN_sobel_correlation_added.ipynb:cell 182	excluded	debugging, duplicate, superseded exploration or post-analysis replaced by verified scripts
