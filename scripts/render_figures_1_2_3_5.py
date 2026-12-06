@@ -1,8 +1,5 @@
 from pathlib import Path
 import json
-from io import BytesIO
-import fitz
-from PIL import Image
 import numpy as np
 import matplotlib
 matplotlib.use('Agg')
@@ -137,48 +134,59 @@ def development_figure():
     fig.text(.955,.105,f'{pixel:+.6f} dB',va='center',ha='right',fontweight='semibold',color=BLUE,fontsize=10)
     save(fig,'binary_oracle_by_scale')
 
-def local_figure(source):
+def local_figure():
+    """Numerical-only replacement for Figure 3, without source image pixels."""
+    from matplotlib.colors import TwoSlopeNorm, LinearSegmentedColormap
+    from matplotlib.cm import ScalarMappable
     record=load(RESULTS/'border_006/0843.json')
-    diagnostics=load(RESULTS/'figures/final_diagnostics.json')
+    diag=load(RESULTS/'figures/final_diagnostics.json')
     archived=load(BASE/'Archived_SSE_Analysis.json')['006']['rows']
     assert max(archived,key=lambda r:r['binary32'])['image']=='0843'
-    crop=diagnostics['selected_patch']
-    assert crop in record['patches'] and crop['srcnn_sse']<crop['carn_sse']
-    assert [round(x,6) for x in diagnostics['shared_display_y_range']]==[.116632,.118942]
-    y,x,y1,x1=crop['lr_box']
-    h=max(p['lr_box'][2] for p in record['patches'])
-    w=max(p['lr_box'][3] for p in record['patches'])
+    patches=record['patches']
+    chosen=diag['selected_patch']
+    assert chosen in patches and chosen==max(patches,key=lambda p:p['carn_sse']-p['srcnn_sse'])
+    y,x,y1,x1=chosen['lr_box']
+    h=max(p['lr_box'][2] for p in patches)
+    w=max(p['lr_box'][3] for p in patches)
     assert (h,w)==(339,510)
-    with fitz.open(source) as pdf:
-        entries=sorted(pdf[0].get_images(full=True),key=lambda item:pdf[0].get_image_rects(item[0])[0].x0)
-        images=[np.asarray(Image.open(BytesIO(pdf.extract_image(ent[0])['image'])).convert('RGB'))
-                for ent in entries[:4]]
-    assert [im.shape[:2] for im in images]==[(205,308),(308,308),(308,308),(308,308)]
-
-    fig=plt.figure(figsize=(3.27,2.68))
-    def panel(left,bottom,width,height,title):
-        fig.text(left,bottom+height+.018,title,ha='left',va='bottom',fontsize=7.9,fontweight='semibold')
-        axis=fig.add_axes([left,bottom,width,height])
-        axis.axis('off')
-        return axis
-    ax0=panel(.012,.561,.469,.347,'(a) HR image and crop')
-    ax0.imshow(images[0],extent=(0,w,h,0),interpolation='nearest')
-    ax0.add_patch(Rectangle((x,y),x1-x,y1-y,fill=False,edgecolor=GOLD,linewidth=1.15))
-    ax1=panel(.519,.561,.469,.347,'(b) LR32 oracle map')
-    for p in record['patches']:
-        ly,lx,by,bx=p['lr_box']
-        color=AMBER if p['srcnn_sse']<p['carn_sse'] else BLUE
-        ax1.add_patch(Rectangle((lx,ly),bx-lx,by-ly,facecolor=color,edgecolor='#faf8f5',linewidth=.32))
-    ax1.set(xlim=(0,w),ylim=(h,0),aspect='equal')
-    ax1.add_patch(Rectangle((x,y),x1-x,y1-y,fill=False,edgecolor=INK,linewidth=2.1,zorder=5))
-    ax1.add_patch(Rectangle((x,y),x1-x,y1-y,fill=False,edgecolor=GOLD,linewidth=1.1,zorder=6))
-    fig.legend(handles=[Patch(facecolor=AMBER,label='SRCNN'),Patch(facecolor=BLUE,label='CARN / tie'),
-                        Patch(facecolor='none',edgecolor=GOLD,label='Crop')],
-               ncol=3,loc='center',bbox_to_anchor=(.5,.515),frameon=False,
-               fontsize=7.2,handlelength=1.05,columnspacing=1.55)
-    for left,img,title in zip((.012,.344,.676),images[1:],('(c) HR','(d) SRCNN','(e) CARN')):
-        axis=panel(left,.023,.311,.38,title)
-        axis.imshow(img,interpolation='nearest')
+    cmap=LinearSegmentedColormap.from_list('model_advantage',[AMBER,'#ffffff',BLUE])
+    norm=TwoSlopeNorm(vmin=-1,vcenter=0,vmax=1)
+    fig=plt.figure(figsize=(3.27,3.10))
+    def panel(left,title,heat=False):
+        fig.text(left,.945,title,fontsize=7.6,fontweight='semibold')
+        ax=fig.add_axes([left,.59,.45,.34])
+        for p in patches:
+            ly,lx,by,bx=p['lr_box']
+            a,b=p['srcnn_sse'],p['carn_sse']
+            delta=(a-b)/(a+b) if a+b else 0
+            color=cmap(norm(delta)) if heat else (AMBER if a<b else BLUE)
+            ax.add_patch(Rectangle((lx,ly),bx-lx,by-ly,facecolor=color,
+                                   edgecolor='#eeeeee',linewidth=.28))
+        ax.set(xlim=(0,w),ylim=(h,0),aspect='equal')
+        ax.add_patch(Rectangle((x,y),x1-x,y1-y,fill=False,edgecolor=INK,linewidth=1.6,zorder=5))
+        ax.add_patch(Rectangle((x,y),x1-x,y1-y,fill=False,edgecolor=GOLD,linewidth=.85,zorder=6))
+        ax.axis('off')
+    panel(.025,'(a) Binary oracle')
+    panel(.525,'(b) Relative SSE',True)
+    fig.legend(handles=[Patch(facecolor=AMBER,label='SRCNN'),Patch(facecolor=BLUE,label='CARN'),
+                        Patch(facecolor='none',edgecolor=GOLD,label='Selected')],
+               ncol=2,loc='center',bbox_to_anchor=(.25,.545),frameon=False,fontsize=6,
+               handlelength=.85,columnspacing=.6,handletextpad=.3)
+    cax=fig.add_axes([.56,.555,.39,.025])
+    cb=fig.colorbar(ScalarMappable(norm=norm,cmap=cmap),cax=cax,orientation='horizontal',ticks=[-1,0,1])
+    cb.set_ticklabels(['−1','0','+1']);cb.ax.tick_params(labelsize=6,length=2,pad=1)
+    cb.outline.set_linewidth(.4)
+    fig.text(.755,.475,'SRCNN  ←  →  CARN',ha='center',fontsize=6.4)
+    fig.text(.025,.42,'(c) Selected patch: squared error',fontsize=7.6,fontweight='semibold')
+    ax=fig.add_axes([.235,.175,.70,.21])
+    a,b=chosen['srcnn_sse'],chosen['carn_sse']
+    ax.barh([0,1],[b,a],color=[BLUE,AMBER],height=.50,zorder=3)
+    ax.set(yticks=[0,1],yticklabels=['CARN','SRCNN'],ylim=(1.55,-.55),xlim=(0,.057))
+    ax.set_xticks([0,.02,.04]);ax.set_xlabel('Patch SSE',labelpad=1)
+    ax.xaxis.grid(True,color=GRID,linewidth=.6);ax.tick_params(labelsize=7)
+    for j,v in enumerate([b,a]):
+        ax.text(v+.001,j,f'{v:.6f}',va='center',fontsize=6.7)
+    fig.text(.50,.025,f'SSE reduction vs. CARN: {100*(1-a/b):.2f}%',ha='center',fontsize=7.3,fontweight='semibold')
     save(fig,'local_complementarity_0843')
 
 def final_oracles_figure():
@@ -200,14 +208,7 @@ def final_oracles_figure():
     save(fig,'final_image_oracles')
 
 if __name__ == '__main__':
-    import argparse
-    parser = argparse.ArgumentParser(description='Render Figures 1, 2 and 5, plus optional Fig. 3 from a separately authorized local PDF.')
-    parser.add_argument('--fig3-source', type=Path, help='Path to the original archived 0843_oracle_context_contrast.pdf (not distributed).')
-    args = parser.parse_args()
     method_figure()
     development_figure()
+    local_figure()
     final_oracles_figure()
-    if args.fig3_source:
-        local_figure(args.fig3_source)
-    else:
-        print('Figure 3 omitted: separately authorized local visual evidence required.')

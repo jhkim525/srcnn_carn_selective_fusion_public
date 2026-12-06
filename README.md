@@ -22,7 +22,7 @@ The investigated LR Sobel rule did not exploit the available local complementari
 
 ## Reproduce the reported results
 
-This public reproduction package reproduces Tables II–IV, Figures 1, 2, 4 and 5, and the lowest-decile analysis from archived numerical outputs for the DIV2K bicubic ×4 experiment. It includes the dated experiment plan, frozen settings, split and fold manifests, development oracle summaries, image and patch SSEs for both masks, and the Sobel patch CSV archive. Image-derived visual evidence is not distributed. Figure 3 is optional and requires a separately obtained, rights-authorized local copy of the original archived PDF.
+This public reproduction package reproduces Tables II–IV, Figures 1–5, and the lowest-decile analysis from archived numerical outputs for the DIV2K bicubic ×4 experiment. It includes the dated experiment plan, frozen settings, split and fold manifests, development oracle summaries, image and patch SSEs for both masks, and the Sobel patch CSV archive. Image-derived visual evidence is not distributed. Figure 3 is the revised numerical-only visualization, generated from archived patch coordinates and SSE values.
 
 From the extracted folder, install the listed Python dependencies and run the scripts:
 
@@ -34,7 +34,7 @@ python scripts/render_figure_4.py
 python scripts/Analyze_Complementarity.py evidence/final_evidence.zip generated/complementarity.json
 ```
 
-The commands write tables, figures, and the retrospective lowest-decile comparison under `generated/`. Table III uses the original paired image resamples. Table IV recalculates both coefficient estimates and both image-clustered intervals for each outcome. Table II uses full-precision values under both masks. The default figures use the saved development gains, the Sobel CSV, and archived convex and binary oracle results. To render Figure 3 only if you have the relevant permission and original archived PDF, run `python scripts/render_figures_1_2_3_5.py --fig3-source /path/to/0843_oracle_context_contrast.pdf`. Display rounding in the Word tables can differ from the CSV.
+The commands write tables, figures, and the retrospective lowest-decile comparison under `generated/`. Table III uses the original paired image resamples. Table IV recalculates both coefficient estimates and both image-clustered intervals for each outcome. Table II uses full-precision values under both masks. All five figures use archived numerical evidence or study methodology; the revised Figure 3 uses no source or reconstruction pixels. Display rounding in the Word tables can differ from the CSV.
 
 To verify the contents in a shell with GNU coreutils, run `sha256sum -c SHA256SUMS` from the extracted folder.
 

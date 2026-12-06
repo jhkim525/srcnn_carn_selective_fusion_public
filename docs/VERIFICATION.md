@@ -13,4 +13,4 @@
 
 **Asset update (2026-12-06):** the original SRCNN and CARN checkpoints were recovered and verified against the frozen hashes. They remain separate from this code-only repository; see docs/ASSET_VERIFICATION.md (or ASSET_VERIFICATION.md within docs).
 
-Historical tests above refer to the private full archive, not this public subset. Public package excludes archived image/PDF files including nested copies; Fig. 3 requires a separately authorized local source. See PUBLIC_RELEASE.md.
+Historical tests above refer to the private full archive, not this public subset. Public package excludes archived image/PDF files including nested copies; The revised Fig. 3 is rendered from numerical patch records without image assets. See PUBLIC_RELEASE.md.
